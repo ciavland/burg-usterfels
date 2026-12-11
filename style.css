@@ -1,0 +1,87 @@
+:root {
+  color-scheme: dark;
+  font-family: "Avenir Next", "Century Gothic", system-ui, sans-serif;
+  color: #fff8e9;
+  background: #08274d;
+  --yellow: #ffdf36;
+}
+* { box-sizing: border-box; }
+body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% 45%, transparent 34%, #071d3fd9 100%),
+    repeating-conic-gradient(from -9deg at 50% 48%, #04336c00 0deg 15deg, #7dccfa19 15deg 30deg),
+    radial-gradient(ellipse at 50% 46%, #167bc4, #0a3568 55%, #071d3f 90%);
+}
+main { flex: 1; }
+.hero {
+  display: grid;
+  justify-items: center;
+  margin-inline: auto;
+  padding: clamp(1.75rem, 4.5vh, 3.4rem) 1.25rem 1.35rem;
+  text-align: center;
+  max-width: 58rem;
+}
+h1 {
+  margin: 0 0 clamp(1.1rem, 3.5vh, 1.9rem);
+  font-size: clamp(1.35rem, 3.75vw, 2.2rem);
+  font-weight: 850;
+  line-height: 1.08;
+  text-shadow: 0 3px 0 #051a39;
+}
+h1 strong {
+  display: block;
+  margin-top: .16em;
+  color: var(--yellow);
+  font-size: clamp(2.32rem, 7.4vw, 5rem);
+  font-weight: 950;
+  letter-spacing: -.055em;
+  text-transform: uppercase;
+}
+.motif {
+  display: block;
+  width: min(100%, clamp(18rem, 49vh, 29rem));
+  height: auto;
+  border-radius: 50%;
+  outline: 3px solid #fff3b2;
+  box-shadow: 0 0 0 7px #061e42, 0 14px 36px #06152ab8;
+}
+.teaser {
+  max-width: 33rem;
+  margin: clamp(1.45rem, 3.8vh, 2.25rem) 0 1.1rem;
+  font-size: clamp(1rem, 2.15vw, 1.18rem);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.download {
+  display: inline-block;
+  padding: .82rem 1.45rem;
+  border: 2px solid var(--yellow);
+  border-radius: .55rem;
+  box-shadow: 0 5px 0 #041834;
+  color: #fff;
+  background: #b6072b;
+  font-weight: 850;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.download:hover { background: #a10526; }
+.download:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+.download:active { transform: translateY(2px); }
+.details {
+  margin: .8rem 0 0;
+  color: #d7e9f9;
+  font-size: .9rem;
+}
+footer {
+  padding: .45rem 1rem 1.15rem;
+  color: #d7e9f9;
+  text-align: center;
+  font-size: .875rem;
+}
